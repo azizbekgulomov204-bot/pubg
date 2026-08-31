@@ -1,0 +1,95 @@
+.tournament-card {
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.tournament-card-image {
+  position: relative;
+  height: 160px;
+  overflow: hidden;
+}
+.tournament-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.tournament-card:hover .tournament-card-image img {
+  transform: scale(1.06);
+}
+.tournament-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(20, 20, 20, 0.8) 100%);
+}
+.tournament-status {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 0.6rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+.tournament-status.upcoming {
+  color: #4fc3f7;
+  background: rgba(79, 195, 247, 0.15);
+  border: 1px solid rgba(79, 195, 247, 0.3);
+}
+.tournament-status.live {
+  color: #f06292;
+  background: rgba(240, 98, 146, 0.15);
+  border: 1px solid rgba(240, 98, 146, 0.3);
+  animation: livePulse 1.5s ease-in-out infinite;
+}
+.tournament-status.completed {
+  color: #999;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.tournament-card-content { padding: 1rem; }
+.tournament-card-name {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+.tournament-card-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 0.75rem;
+}
+.tournament-card-prizes {
+  display: flex;
+  gap: 8px;
+}
+.tournament-prize {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 8px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.tp-label {
+  font-size: 0.55rem;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.3);
+}
+.tp-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #f0c040;
+}
+@keyframes livePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

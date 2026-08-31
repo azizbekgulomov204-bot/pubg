@@ -1,0 +1,80 @@
+.weapon-card {
+  position: relative;
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.weapon-card-fav {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+}
+.weapon-card-image {
+  height: 160px;
+  background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.weapon-card-image img {
+  max-width: 85%;
+  max-height: 110px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+.weapon-card:hover .weapon-card-image img {
+  transform: scale(1.08);
+}
+.weapon-card-content {
+  padding: 1rem;
+}
+.weapon-card-header {
+  margin-bottom: 0.75rem;
+}
+.weapon-card-name {
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 0.15rem;
+}
+.weapon-card-category {
+  font-size: 0.7rem;
+  color: #f0c040;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.weapon-card-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 0.75rem;
+}
+.weapon-card-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.wcs-label {
+  font-size: 0.55rem;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.3);
+  padding: 2px 6px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 2px;
+  text-align: center;
+}
+.wcs-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}

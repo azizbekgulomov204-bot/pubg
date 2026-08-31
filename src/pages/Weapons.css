@@ -1,0 +1,134 @@
+.weapon-filters { margin-bottom: 2rem; }
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.filter-tab {
+  padding: 8px 20px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+.filter-tab:hover {
+  border-color: rgba(240,192,64,0.3);
+  color: #fff;
+}
+.filter-tab.active {
+  background: linear-gradient(135deg, #f0c040, #e8a020);
+  color: #0a0a0a;
+  border-color: transparent;
+}
+.weapon-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+.weapon-modal {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  min-height: 400px;
+}
+.weapon-modal-image {
+  position: relative;
+  background: linear-gradient(160deg, #1c1c1c, #0d0d0d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+.weapon-modal-image img {
+  max-width: 90%;
+  max-height: 300px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.6));
+}
+.weapon-modal-category {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f0c040;
+  background: rgba(0,0,0,0.6);
+  padding: 4px 10px;
+  border-radius: 3px;
+}
+.weapon-modal-content { padding: 2rem; }
+.weapon-modal-name {
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+.weapon-modal-specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+.wm-spec {
+  background: rgba(255,255,255,0.03);
+  padding: 10px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.wms-label { font-size: 0.6rem; letter-spacing: 1px; color: rgba(255,255,255,0.3); }
+.wms-value { font-size: 1rem; font-weight: 700; color: #f0c040; }
+.weapon-modal-desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.weapon-stat-bars { display: flex; flex-direction: column; gap: 10px; }
+.weapon-stat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.wsr-label {
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.4);
+  width: 70px;
+  text-transform: uppercase;
+}
+.wsr-track {
+  flex: 1;
+  height: 8px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.wsr-fill { height: 100%; border-radius: 4px; }
+.wsr-fill.damage { background: linear-gradient(90deg, #f0c040, #e8a020); }
+.wsr-fill.range { background: linear-gradient(90deg, #4fc3f7, #0288d1); }
+.wsr-fill.accuracy { background: linear-gradient(90deg, #ba68c8, #7b1fa2); }
+.wsr-fill.mobility { background: linear-gradient(90deg, #66bb6a, #2e7d32); }
+.wsr-value { font-size: 0.75rem; font-weight: 700; color: rgba(255,255,255,0.6); width: 30px; text-align: right; }
+@media (max-width: 1024px) {
+  .weapon-grid { grid-template-columns: repeat(3, 1fr); }
+  .weapon-modal { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .weapon-grid { grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
+}
+@media (max-width: 480px) {
+  .weapon-grid { grid-template-columns: 1fr; }
+  .weapon-modal-content { padding: 1.25rem; }
+}

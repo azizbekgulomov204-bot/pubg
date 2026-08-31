@@ -1,0 +1,92 @@
+.esp-section { margin-bottom: 3.5rem; }
+.esp-section-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #f0c040;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+  position: relative;
+  padding-left: 14px;
+}
+.esp-section-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  background: linear-gradient(180deg, #f0c040, #e8a020);
+  border-radius: 2px;
+}
+.esp-section-note {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.3);
+  font-style: italic;
+  margin-bottom: 1.25rem;
+}
+.esp-matches-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.esp-tournaments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.esp-rankings-table {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.rank-table-header,
+.rank-table-row {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1.5fr 0.7fr 0.7fr;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  gap: 8px;
+}
+.rank-table-header {
+  background: rgba(255,255,255,0.02);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.4);
+  text-transform: uppercase;
+}
+.rank-table-row {
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 0.85rem;
+  transition: background 0.2s ease;
+}
+.rank-table-row:last-child { border-bottom: none; }
+.rank-table-row:hover { background: rgba(240,192,64,0.03); }
+.rank-table-row.top { background: rgba(240,192,64,0.04); }
+.rank-pos { font-weight: 800; color: rgba(255,255,255,0.3); }
+.rank-table-row.top .rank-pos { color: #f0c040; }
+.rank-team { font-weight: 800; color: #fff; }
+.rank-region { color: rgba(255,255,255,0.5); }
+.rank-wins { color: rgba(255,255,255,0.5); }
+.rank-rating { font-weight: 800; color: #f0c040; }
+.esp-teams-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+@media (max-width: 1024px) {
+  .esp-matches-grid, .esp-tournaments-grid { grid-template-columns: repeat(2, 1fr); }
+  .esp-teams-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+  .esp-matches-grid, .esp-tournaments-grid { grid-template-columns: 1fr; }
+  .esp-teams-grid { grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
+  .rank-table-header, .rank-table-row { grid-template-columns: 0.5fr 2fr 1fr 0.6fr; }
+  .rank-region { display: none; }
+}
+@media (max-width: 480px) {
+  .esp-teams-grid { grid-template-columns: 1fr; }
+}

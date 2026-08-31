@@ -1,0 +1,72 @@
+.skin-card {
+  position: relative;
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.skin-card-fav {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+}
+.skin-card-image {
+  position: relative;
+  height: 200px;
+  background: linear-gradient(160deg, #1c1c1c, #0d0d0d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.skin-card-image img {
+  max-width: 90%;
+  max-height: 160px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+  filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.6));
+  z-index: 2;
+}
+.skin-card:hover .skin-card-image img {
+  transform: scale(1.05);
+}
+.skin-card-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 60%, rgba(240, 192, 64, 0.06) 0%, transparent 60%);
+}
+.skin-card-content { padding: 1rem; }
+.skin-card-category {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f0c040;
+}
+.skin-card-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.skin-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.skin-card-collection {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+.skin-card-rarity {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 3px;
+}

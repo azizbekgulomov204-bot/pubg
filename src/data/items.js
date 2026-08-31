@@ -1,0 +1,25 @@
+export const items = [
+  { id: "firstaid", name: "First Aid Kit", category: "Healing", description: "Restores health to 75% over 6 seconds. Cannot be used while below 0 health.", rarity: "Common", image: "https://i.imgur.com/firstaid-placeholder.png" },
+  { id: "medkit", name: "Med Kit", category: "Healing", description: "Fully restores health to 100% over 8 seconds. Rare and valuable healing item.", rarity: "Rare", image: "https://i.imgur.com/medkit-placeholder.png" },
+  { id: "bandage", name: "Bandage", category: "Healing", description: "Restores a small amount of health. Each bandage heals 10 HP up to 75% health. Fast to apply.", rarity: "Common", image: "https://i.imgur.com/bandage-placeholder.png" },
+  { id: "energydrink", name: "Energy Drink", category: "Boost", description: "Provides a boost that slowly regenerates health over time. Also increases movement speed slightly.", rarity: "Common", image: "https://i.imgur.com/energydrink-placeholder.png" },
+  { id: "painkiller", name: "Painkiller", category: "Boost", description: "Provides a larger boost than Energy Drink. Heals over time and increases speed. Takes 6 seconds to use.", rarity: "Uncommon", image: "https://i.imgur.com/painkiller-placeholder.png" },
+  { id: "adrenaline", name: "Adrenaline Syringe", category: "Boost", description: "Provides the maximum boost. Fully fills the boost bar for maximum health regeneration and speed increase.", rarity: "Rare", image: "https://i.imgur.com/adrenaline-placeholder.png" },
+  { id: "helmet1", name: "Helmet (Level 1)", category: "Armor", description: "Basic helmet that reduces headshot damage. Can absorb some damage before being destroyed.", rarity: "Common", image: "https://i.imgur.com/helmet1-placeholder.png" },
+  { id: "helmet2", name: "Helmet (Level 2)", category: "Armor", description: "Standard military helmet with better headshot protection. Absorbs more damage than Level 1.", rarity: "Uncommon", image: "https://i.imgur.com/helmet2-placeholder.png" },
+  { id: "helmet3", name: "Helmet (Level 3)", category: "Armor", description: "Heavy-duty helmet with maximum headshot protection. Only helmet that can survive an AWM shot.", rarity: "Rare", image: "https://i.imgur.com/helmet3-placeholder.png" },
+  { id: "vest1", name: "Armor Vest (Level 1)", category: "Armor", description: "Basic body armor that reduces torso damage. Common and provides essential protection.", rarity: "Common", image: "https://i.imgur.com/vest1-placeholder.png" },
+  { id: "vest2", name: "Armor Vest (Level 2)", category: "Armor", description: "Military-grade body armor with good torso protection. Standard competitive gear.", rarity: "Uncommon", image: "https://i.imgur.com/vest2-placeholder.png" },
+  { id: "vest3", name: "Armor Vest (Level 3)", category: "Armor", description: "Heavy body armor with maximum torso protection. Rare but provides significant damage reduction.", rarity: "Rare", image: "https://i.imgur.com/vest3-placeholder.png" },
+  { id: "frag", name: "Frag Grenade", category: "Throwable", description: "Explosive grenade that deals area damage. Can be cooked to reduce enemy reaction time.", rarity: "Common", image: "https://i.imgur.com/frag-placeholder.png" },
+  { id: "smoke", name: "Smoke Grenade", category: "Throwable", description: "Creates a large smoke cloud for visual cover. Essential for reviving teammates and rotating.", rarity: "Common", image: "https://i.imgur.com/smoke-placeholder.png" },
+  { id: "molotov", name: "Molotov Cocktail", category: "Throwable", description: "Creates a pool of fire that deals damage over time. Excellent for area denial and flushing enemies.", rarity: "Common", image: "https://i.imgur.com/molotov-placeholder.png" },
+  { id: "stun", name: "Stun Grenade", category: "Throwable", description: "Blinds and deafens enemies caught in the blast radius. Useful for pushing buildings.", rarity: "Common", image: "https://i.imgur.com/stun-placeholder.png" },
+  { id: "gas", name: "Gas Can", category: "Throwable", description: "A portable gas can that can be placed and shot to create an explosion. Used as traps.", rarity: "Common", image: "https://i.imgur.com/gas-placeholder.png" },
+  { id: "backpack1", name: "Backpack (Level 1)", category: "Armor", description: "Small backpack that increases inventory capacity. Found early in games.", rarity: "Common", image: "https://i.imgur.com/backpack1-placeholder.png" },
+  { id: "backpack2", name: "Backpack (Level 2)", category: "Armor", description: "Medium backpack with increased carrying capacity. Standard competitive gear.", rarity: "Uncommon", image: "https://i.imgur.com/backpack2-placeholder.png" },
+  { id: "backpack3", name: "Backpack (Level 3)", category: "Armor", description: "Large backpack with maximum carrying capacity. Allows carrying extensive supplies.", rarity: "Rare", image: "https://i.imgur.com/backpack3-placeholder.png" }
+];
+
+export const getItemById = (id) => items.find(i => i.id === id);
+export const getItemsByCategory = (category) => items.filter(i => i.category === category);

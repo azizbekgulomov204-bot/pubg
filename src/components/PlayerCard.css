@@ -1,0 +1,85 @@
+.player-card {
+  position: relative;
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.player-card-fav {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+}
+.player-card-image {
+  position: relative;
+  display: block;
+  height: 180px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+}
+.player-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.player-card:hover .player-card-image img {
+  transform: scale(1.06);
+}
+.player-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(20, 20, 20, 0.9) 100%);
+}
+.player-rating {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #0a0a0a;
+  background: #f0c040;
+  padding: 3px 10px;
+  border-radius: 3px;
+}
+.player-card-content { padding: 1rem; }
+.player-card-nick {
+  font-size: 1.15rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 0.15rem;
+}
+.player-card-realname {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 0.5rem;
+}
+.player-card-meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 0.5rem;
+}
+.player-card-country,
+.player-card-team {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+.player-card-country {
+  color: #4fc3f7;
+  background: rgba(79, 195, 247, 0.1);
+}
+.player-card-team {
+  color: #f0c040;
+  background: rgba(240, 192, 64, 0.1);
+}
+.player-card-role {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}

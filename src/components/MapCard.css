@@ -1,0 +1,109 @@
+.map-card {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: #141414;
+  cursor: pointer;
+}
+.map-card-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+.map-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  display: block;
+}
+.map-card:hover .map-card-image img {
+  transform: scale(1.08);
+}
+.map-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 40%,
+    rgba(5, 5, 5, 0.8) 100%
+  );
+}
+.map-card-fav {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+.map-card-stats {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 2;
+}
+.map-stat {
+  display: flex;
+  flex-direction: column;
+}
+.map-stat-value {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #f0c040;
+}
+.map-stat-label {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.5);
+}
+.map-stat-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.2);
+}
+.map-card-content {
+  padding: 1.25rem;
+}
+.map-card-name {
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+.map-card-terrain {
+  font-size: 0.8rem;
+  color: #f0c040;
+  margin-bottom: 0.75rem;
+}
+.map-card-desc {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.map-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #f0c040;
+  text-decoration: none;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: all 0.3s ease;
+}
+.map-card:hover .map-card-link {
+  opacity: 1;
+  transform: translateY(0);
+}

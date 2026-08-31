@@ -1,0 +1,75 @@
+.final-hero {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #050505;
+}
+.final-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1920&q=80') center/cover no-repeat;
+  animation: finalFade 8s ease-in-out infinite;
+}
+.final-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, #0a0a0a 0%, rgba(5,5,5,0.4) 50%, #050505 100%),
+    radial-gradient(ellipse at center, transparent 30%, rgba(5,5,5,0.8) 100%);
+}
+.final-hero-smoke {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 70%, rgba(240, 192, 64, 0.04) 0%, transparent 60%);
+  animation: smokeShift 12s ease-in-out infinite;
+}
+.final-hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+.final-hero-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: 6px;
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.final-hero-accent {
+  background: linear-gradient(135deg, #f0c040, #e8a020);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.final-hero-subtitle {
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 2px;
+  margin-bottom: 2.5rem;
+}
+.final-hero-btn { font-size: 1rem; padding: 16px 40px; }
+.final-hero-cats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 2.5rem;
+}
+.final-hero-cats span {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+}
+.final-hero-dot { color: #f0c040 !important; }
+@keyframes finalFade {
+  0%, 100% { opacity: 0.9; }
+  50% { opacity: 1; }
+}

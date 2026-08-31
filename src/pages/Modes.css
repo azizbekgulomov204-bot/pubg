@@ -1,0 +1,67 @@
+.modes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.mode-card {
+  background: #141414;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.mode-image {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+}
+.mode-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.mode-card:hover .mode-image img { transform: scale(1.06); }
+.mode-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(20,20,20,0.95) 100%);
+}
+.mode-name {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+  font-size: 1.4rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  z-index: 2;
+}
+.mode-content { padding: 1.25rem; }
+.mode-meta {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 0.5rem;
+}
+.mode-players,
+.mode-style {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+.mode-players { color: #f0c040; background: rgba(240,192,64,0.1); }
+.mode-style { color: rgba(255,255,255,0.5); background: rgba(255,255,255,0.06); }
+.mode-desc {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+}
+@media (max-width: 1024px) {
+  .modes-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .modes-grid { grid-template-columns: 1fr; }
+}

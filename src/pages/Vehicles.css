@@ -1,0 +1,67 @@
+.vehicle-filters { margin-bottom: 2rem; }
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.vehicle-modal { padding: 1.5rem; }
+.vehicle-modal-image {
+  height: 220px;
+  background: linear-gradient(160deg, #1c1c1c, #0d0d0d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+.vehicle-modal-image img {
+  max-width: 85%;
+  max-height: 180px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.5));
+}
+.vm-type {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #f0c040;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+.vm-name {
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+.vm-desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+.vm-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.vm-stat {
+  background: rgba(255,255,255,0.03);
+  padding: 12px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.vms-label { font-size: 0.6rem; letter-spacing: 1px; color: rgba(255,255,255,0.3); }
+.vms-value { font-size: 1.2rem; font-weight: 800; color: #f0c040; }
+@media (max-width: 1024px) {
+  .vehicle-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .vehicle-grid { grid-template-columns: 1fr; }
+}

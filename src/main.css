@@ -1,0 +1,194 @@
+:root {
+  --bg: #050505;
+  --bg-soft: #0a0a0a;
+  --panel: #141414;
+  --panel-2: #1a1a1a;
+  --border: rgba(255, 255, 255, 0.06);
+  --accent: #f0c040;
+  --accent-2: #e8a020;
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.4);
+  --military-gray: #2a2a2a;
+  --muted-green: #4a5a4a;
+  --sand: #c2b280;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Rajdhani', 'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  background: #050505;
+  color: var(--text);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(240, 192, 64, 0.2) transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: #0a0a0a; }
+*::-webkit-scrollbar-thumb { background: rgba(240, 192, 64, 0.15); border-radius: 4px; }
+*::-webkit-scrollbar-thumb:hover { background: rgba(240, 192, 64, 0.3); }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Rajdhani', 'Segoe UI', sans-serif;
+  font-weight: 700;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(240, 192, 64, 0.3);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid #f0c040;
+  outline-offset: 2px;
+}
+
+.app {
+  position: relative;
+  min-height: 100vh;
+  background: #050505;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 30px;
+  background: linear-gradient(135deg, #f0c040, #e8a020);
+  color: #0a0a0a;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  transition: all 0.3s ease;
+  font-family: inherit;
+  justify-content: center;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(240, 192, 64, 0.3);
+}
+
+.page {
+  padding-top: 90px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 4rem;
+  min-height: 100vh;
+}
+.page-header {
+  text-align: center;
+  padding: 3rem 0 2.5rem;
+}
+.page-title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  position: relative;
+  display: inline-block;
+}
+.page-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #f0c040, #e8a020);
+}
+.page-subtitle {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: 1.5rem;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.filter-tab {
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+.filter-tab:hover { border-color: rgba(240, 192, 64, 0.3); color: #fff; }
+.filter-tab.active {
+  background: linear-gradient(135deg, #f0c040, #e8a020);
+  color: #0a0a0a;
+  border-color: transparent;
+}
+
+.rarity-common { color: #999; background: rgba(255,255,255,0.08); }
+.rarity-uncommon { color: #4fc3f7; background: rgba(79,195,247,0.1); }
+.rarity-rare { color: #ba68c8; background: rgba(186,104,200,0.1); }
+.rarity-epic { color: #f06292; background: rgba(240,98,146,0.1); }
+.rarity-legendary { color: #f0c040; background: rgba(240,192,64,0.12); }
+
+.not-found {
+  text-align: center;
+  padding: 5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+.not-found h1 {
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+@media (max-width: 768px) {
+  .page { padding: 70px 1rem 3rem; }
+}

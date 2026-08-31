@@ -1,0 +1,24 @@
+.fav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: rgba(0, 0, 0, 0.5);
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  transition: all 0.2s ease;
+  z-index: 5;
+}
+.fav-btn.sm { width: 28px; height: 28px; }
+.fav-btn.md { width: 34px; height: 34px; }
+.fav-btn.lg { width: 40px; height: 40px; }
+.fav-btn:hover {
+  background: rgba(240, 192, 64, 0.2);
+  color: #f0c040;
+}
+.fav-btn.active {
+  color: #f0c040;
+  background: rgba(240, 192, 64, 0.15);
+}

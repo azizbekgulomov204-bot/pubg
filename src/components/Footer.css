@@ -1,0 +1,121 @@
+.footer {
+  position: relative;
+  background: #0a0a0a;
+  border-top: 1px solid rgba(240, 192, 64, 0.08);
+  padding: 3rem 0 1.5rem;
+}
+.footer-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, transparent, rgba(240, 192, 64, 0.02)),
+    radial-gradient(ellipse at bottom, rgba(240, 192, 64, 0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+.footer-inner {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 2rem;
+}
+.footer-logo {
+  display: flex;
+  gap: 6px;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+.footer-logo-pubg { color: #fff; }
+.footer-logo-hub {
+  background: linear-gradient(135deg, #f0c040, #e8a020);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.footer-tagline {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.4);
+  line-height: 1.6;
+  max-width: 300px;
+}
+.footer-col-title {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #f0c040;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.footer-links-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.footer-links-grid a {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.footer-links-grid a:hover {
+  color: #f0c040;
+  padding-left: 4px;
+}
+.footer-social {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.footer-social a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.5);
+  transition: all 0.2s ease;
+}
+.footer-social a:hover {
+  border-color: #f0c040;
+  color: #f0c040;
+  background: rgba(240, 192, 64, 0.08);
+}
+.footer-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  margin: 2rem 0 1.5rem;
+}
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  text-align: center;
+}
+.footer-copy {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.3);
+}
+.footer-disclaimer {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.25);
+  max-width: 600px;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .footer-inner { padding: 0 1rem; }
+}
